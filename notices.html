@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notices — College of Engineering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>College of Engineering News &amp; Notice Board</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="news.html">News</a>
+      <a href="notices.html" class="active">Notices</a>
+      <a href="events.html">Events</a>
+      <a href="archive.html">Archive</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Academic &amp; Administrative Notices</h2>
+    <button onclick="filterNotices('All')">All</button>
+    <button onclick="filterNotices('Exam')">Exam</button>
+    <button onclick="filterNotices('Academic')">Academic</button>
+
+    <div class="grid" style="margin-top:12px;">
+      <div class="card urgent notice" data-cat="Exam">
+        <span class="badge badge-red">Urgent</span>
+        <span class="badge">Exam</span>
+        <h3>Revised Exam Timetable</h3>
+        <p>Morning exams on Jan 14 are moved to Jan 19, 2027.</p>
+        <small>Published: Dec 18, 2026 | Dept: Exam Cell</small>
+      </div>
+      <div class="card notice" data-cat="Academic">
+        <span class="badge">Academic</span>
+        <h3>Elective Registration Due</h3>
+        <p>Submit open elective choices online by Dec 28, 2026.</p>
+        <small>Published: Dec 17, 2026 | Dept: Registrar Office</small>
+      </div>
+      <div class="card notice" data-cat="Academic">
+        <span class="badge">Academic</span>
+        <h3>Scholarship Renewal Open</h3>
+        <p>Submit mark sheets and forms before Jan 12, 2027.</p>
+        <small>Published: Dec 16, 2026 | Dept: Financial Aid</small>
+      </div>
+    </div>
+
+    <h2>Ask a Question About a Notice</h2>
+    <form id="form" class="card" onsubmit="return checkForm()">
+      <label for="notice">Select Notice</label>
+      <select id="notice">
+        <option>Revised Exam Timetable</option>
+        <option>Elective Registration Due</option>
+        <option>Scholarship Renewal Open</option>
+      </select>
+      <label for="email">Your Email *</label>
+      <input id="email" type="text" placeholder="student@crestview.edu">
+      <label for="q">Your Question *</label>
+      <textarea id="q" rows="3" placeholder="Type your question here..."></textarea>
+      <button type="submit">Submit Question</button>
+      <p id="msg"></p>
+    </form>
+  </main>
+  <footer>
+    College of Engineering | Notice Board: Admin Block A, Room 102 | notices@crestview.edu
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
